@@ -1,0 +1,107 @@
+body {
+    color: #c9d1d9;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+    background-image: url('../../assets/img/concert.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.cache {
+    display: none;
+}
+
+
+/* --- LA ZONE CLIQUABLE SUR L'IMAGE --- */
+.zone-manivelle {
+    position: absolute;
+    /* Ajustez ces 4 valeurs pour placer la zone sur la poignée/roue de votre image */
+    top: 38vh;
+    left: 53vw;
+    width: 14vw;
+    height: 24vh;
+    
+    cursor: pointer;
+    /* Décommentez la ligne suivante pendant que vous placez le carré sur votre photo */
+    /* border: 2px dashed yellow; */
+}
+
+
+
+/* --- ÉCRAN DE VICTOIRE (caché au début) --- */
+.terminal-victoire {
+    background-color: rgba(22, 27, 34, 0.94);
+    border: 2px solid #4b0082;
+    border-radius: 8px;
+    padding: 30px;
+    max-width: 580px;
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+    position: relative;
+    left: 30%;
+}
+
+.badge-succes {
+    display: inline-block;
+    background-color: #238636;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+.terminal-victoire h1 {
+    color: #4b0082;
+    margin: 10px 0;
+    font-size: 1.8em;
+}
+
+.recap-mission {
+    background-color: #010409;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 15px 25px;
+    margin: 20px auto;
+    text-align: left;
+    max-width: 400px;
+}
+
+.recap-mission h3 {
+    color: #58a6ff;
+    margin-top: 0;
+    text-align: center;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 8px;
+}
+
+.recap-mission p {
+    margin: 8px 0;
+    font-size: 0.95em;
+}
+
+.btn-rejouer {
+    display: inline-block;
+    background-color: #4b0082;
+    color: white;
+    padding: 14px 28px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.btn-rejouer:hover {
+    background-color: #4b0082;
+}
+
+/* --- QUAND ON CLIQUE SUR LA ZONE DE L'IMAGE --- */
+
+
+#ouvrir-sas:checked ~ .terminal-victoire {
+    display: block;
+}

@@ -1,0 +1,110 @@
+body {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  font-family: "Courier New", Courier, monospace;
+  position: absolute;
+  top: 10%;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  overflow: hidden;
+}
+
+/* 1. L'arrière-plan */
+.arriere-plan {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../../assets/img/manger.png");
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+/* 2. Votre terminal */
+.terminal {
+  background-color: rgba(22, 27, 34, 0.85);
+  border: 2px solid #30363d;
+  border-radius: 150px;
+  padding: 67px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 0 25px rgba(0, 255, 170, 0.1);
+  text-align: center;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  right: 0;
+  margin: auto;
+  height: 40vh;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: #742dd2;
+  border-bottom: 1px solid #30363d;
+  padding-bottom: 15px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Boutons généraux */
+.btn {
+  display: inline-block;
+  background-color: #742dd2;
+  color: #742dd2;
+  border: 1px solid #742dd2s;
+  padding: 12px 24px;
+  margin: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #742dd2;
+  color: #0d1117;
+}
+
+/* ÉTAPE 1 : Mécanique de l'interrupteur */
+.cache {
+  display: none;
+}
+
+.btn-lumiere {
+  display: inline-block;
+  background-color: #742dd2;
+  color: #0d1117;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  /* Change le pointeur par une main */
+  cursor: pointer;
+  margin: 15px 0;
+}
+
+.zone-sombre {
+  background-color: #010409;
+  color: #30363d;
+  padding: 20px;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+.indice-cache {
+  display: none;
+}
+
+#interrupteur:checked ~ .terminal .indice-cache {
+  display: block;
+}
+
+#interrupteur:checked ~ .terminal {
+  height: 70vh; /* Hauteur plus grande pour accueillir l'indice */
+}
